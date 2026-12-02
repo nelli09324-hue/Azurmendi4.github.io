@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ресторан Azurmendi</title>
+    <meta name="description" content="Ресторан Azurmendi под руководством шеф-повара Энеко Ачи: дегустация авторского сета из 12 перемен блюд, винный погреб, закрытые банкеты и выездной кейтеринг премиум-класса.">
+    <meta name="keywords" content="ресторан авторской кухни, баскская кухня, дегустационный сет, винный погреб, организация банкетов, кейтеринг премиум класса, ресторан высокой кухни, Azurmendi">
+    <link rel="icon" href="utensils-solid-full.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="box">
+            <img src="utensils-solid-full.svg" alt="Логотип">
+        </a>
+        <nav class="menu">
+            <a href="#about"><i class="fa-solid fa-circle-info"></i> О нас</a>
+            <a href="#services"><i class="fa-solid fa-bell-concierge"></i> Услуги</a>
+            <a href="#contacts"><i class="fa-solid fa-phone"></i> Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="yellow">
+            <button class="prev" id="prevBtn">❮</button>
+            <div class="slider-content">
+                <p>Azurmendi</p>
+                <img src="Azurmendi-enko-atxa.jpg" alt="Azurmendi" class="slide active">
+                <img src="azurmendi-restaurantes-michelin-enekoatxa.jpg" alt="Azurmendi" class="slide">
+                <img src="michelin-azurmendi-restaurantes.jpg" alt="Azurmendi" class="slide">
+            </div>
+            <button class="next" id="nextBtn">❯</button>
+        </section>
+
+        <section class="white1" id="about">
+            <img src="hall-azurmendi_3.jpg" alt="Философия вкуса" class="about-img">
+            <div class="about-text">
+                <h2>Философия вкуса</h2>
+                <p>
+                    Ресторан Azurmendi под руководством шеф-повара Энеко Ачи объединяет традиции баскской кухни и современные гастрономические технологии.
+                </p>
+                <a href="#services" class="btn-more">Продолжить <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </section>
+
+        <section class="white2" id="services">
+            <div class="services">
+                <div class="service-card">
+                    <h3><i class="fa-solid fa-utensils"></i> Дегустация</h3>
+                    <p>Авторский сет из 12 перемен блюд от шеф-повара.</p>
+                </div>
+                <div class="service-card">
+                    <h3><i class="fa-solid fa-wine-glass"></i> Винный погреб</h3>
+                    <p>Подбор редких коллекционных вин к каждому ужину.</p>
+                </div>
+                <div class="service-card">
+                    <h3><i class="fa-solid fa-champagne-glasses"></i> Банкеты</h3>
+                    <p>Организация закрытых гастрономических вечеров.</p>
+                </div>
+                <div class="service-card">
+                    <h3><i class="fa-solid fa-truck"></i> Кейтеринг</h3>
+                    <p>Выездное ресторанное обслуживание премиум-класса.</p>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contacts">
+                <div class="inputs-row">
+                    <input type="text" placeholder="Имя" required>
+                    <input type="tel" placeholder="Телефон" required>
+                </div>
+                <button type="submit" class="btn-submit"><i class="fa-solid fa-paper-plane"></i> Отправить</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="blue">
+        <div class="socials">
+            <a href="#" class="social-box">
+                <img src="facebook-brands-solid-full.svg" alt="Facebook">
+            </a>
+            <a href="#" class="social-box">
+                <img src="instagram-brands-solid-full.svg" alt="Instagram">
+            </a>
+            <a href="#" class="social-box">
+                <img src="youtube-brands-solid-full.svg" alt="YouTube">
+            </a>
+            <a href="#" class="social-box">
+                <img src="tiktok-brands-solid-full.svg" alt="TikTok">
+            </a>
+        </div>
+        <div class="footer-text">
+            © 2026 Ресторан Azurmendi. Все права защищены.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
